@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://hostcloudbr.com/
+
+# Sitemaps
+Sitemap: https://hostcloudbr.com/sitemap.xml
